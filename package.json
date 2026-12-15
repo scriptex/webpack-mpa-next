@@ -42,7 +42,7 @@
 		"itcss": "2.1.0"
 	},
 	"devDependencies": {
-		"@babel/core": "8.1.7",
+		"@babel/core": "8.1.8",
 		"@babel/preset-env": "8.1.5",
 		"autoprefixer": "10.7.1",
 		"babel-loader": "10.1.1",
